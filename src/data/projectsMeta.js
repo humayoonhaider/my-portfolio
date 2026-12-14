@@ -7,9 +7,12 @@ export const PORTFOLIO_PROJECTS = [
     featured: true,
     wallpaperKey: "schoolMis",
     alt: "School Management Information System 3D dashboard showcase",
-    tech: ["React.js", "JavaScript", "Axios", "JSON Server", "CRUD"],
+    tech: ["React", "Vite", "TypeScript", "Tailwind CSS", "Supabase (PostgreSQL)", "Auth & Row Level Security"],
     description:
-      "A modern School Management Information System built with React.js for managing students, courses, fees, certificates, enrollments, and administrative workflows through a responsive and interactive interface.",
+      "Students, attendance, exams, and fees in one responsive admin dashboard — with role-based access for Super Admin, Principal, and Staff, printable fee vouchers, and analytics.",
+    problem: "School admin work spread across registers and spreadsheets, with no control over who can see or change what.",
+    built: "A management system with role-based access (Super Admin / Principal / Staff), attendance, exams, fees with printable vouchers, and analytics — backed by Supabase (PostgreSQL, Auth, Row Level Security).",
+    note: "The live demo opens straight into a populated dashboard, so you can see exactly how it works.",
     liveUrl: "https://mis-for-school.vercel.app/",
     githubUrl: "https://github.com/humayoonhaider/MIS-FOR-SCHOOL",
   },
@@ -23,12 +26,15 @@ export const PORTFOLIO_PROJECTS = [
     alt: "Meridian MDCAT medical entrance preparation portal 3D showcase",
     tech: ["React.js", "Cloudflare Workers", "MCQs Engine", "Timed Drills", "Responsive UI"],
     description:
-      "Official Meridian MDCAT preparation portal featuring PMDC-aligned verified MCQs, clinical rationales, timed practice drills, structured subject libraries, and secure access-card validation.",
+      "An MDCAT preparation portal with structured MCQs, timed practice drills, subject libraries, and access-card validation.",
+    problem: "Students need structured, timed MDCAT practice in one place.",
+    built: "A preparation library with MCQ practice, timed drills, subject-wise content, and access-card validation.",
+    note: "Private access: entry is access-card based, so visitors cannot browse inside freely. Screenshots or a guided demo are available on request.",
     liveUrl: "https://mdcat.zenvex.workers.dev/",
   },
   {
     id: "aurelia-grand-hotel",
-    number: "03) LUXURY HOSPITALITY",
+    number: "03) LUXURY HOSPITALITY — CONCEPT DEMO",
     titleHighlight: "Aurelia Grand",
     titleRest: "Hotel Islamabad",
     featured: false,
@@ -36,7 +42,10 @@ export const PORTFOLIO_PROJECTS = [
     alt: "Aurelia Grand Hotel luxury hospitality showcase in Islamabad",
     tech: ["React.js", "Modern UI/UX", "Booking Flow", "Responsive Design"],
     description:
-      "A refined luxury hotel booking experience in the heart of Islamabad, designed for calm, elegance, and seamless suite exploration with editorial typography and responsive reservation journeys.",
+      "A concept-demo hotel website with suite exploration and a responsive reservation journey, so guests can browse and enquire without friction.",
+    problem: "Guests need to explore rooms and start a booking easily, on any device.",
+    built: "A responsive hotel site with suite listings and a clear booking flow.",
+    note: "Concept demo for a fictional hotel, built to show the booking experience a real property could offer.",
     liveUrl: "https://aureliagrandhotel.vercel.app/",
   },
   {
@@ -49,7 +58,9 @@ export const PORTFOLIO_PROJECTS = [
     alt: "NOVA cinematic 3D AI humanoid robotics interface showcase",
     tech: ["Three.js", "React.js", "WebGL 3D", "Telemetry UI"],
     description:
-      "Interactive cinematic 3D AI robotics showcase featuring humanoid autonomous systems, real-time neural telemetry visualization, and futuristic spatial product presentation.",
+      "An interactive 3D robotics showcase with real-time telemetry-style visualization — a selected experiment in WebGL product presentation.",
+    problem: "Complex products are hard to present with static images.",
+    built: "An interactive Three.js/WebGL showcase with a telemetry-style interface.",
     liveUrl: "https://novarobots.vercel.app/",
   },
   {
@@ -62,7 +73,9 @@ export const PORTFOLIO_PROJECTS = [
     alt: "ZENVEX AI intelligent neural workspace 3D showcase",
     tech: ["React.js", "Multimodal AI", "Cloudflare Workers", "Live Vision", "Voice UI"],
     description:
-      "Elite intelligent workspace powered by the ZENVEX AI Neural Core with fast multimodal reasoning, real-time live vision capabilities, voice synthesis, and persistent authentication.",
+      "An AI workspace experiment with multimodal interaction, live vision, voice UI, and persistent authentication.",
+    problem: "AI tools often feel fragmented across separate interfaces.",
+    built: "A single workspace combining chat, live vision, and voice interaction.",
     liveUrl: "https://zenvexai.zenvex.workers.dev/",
   },
 ];

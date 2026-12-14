@@ -5,6 +5,7 @@ import {
   Code2,
   FolderKanban,
   BriefcaseBusiness,
+  LayoutDashboard,
   Mail,
   ArrowUpRight,
   Menu,
@@ -58,6 +59,7 @@ function Navbar() {
 
       const sections = [
         "aboutMe",
+        "services",
         "mySkills",
         "myProjects",
         "myExperience",
@@ -98,7 +100,7 @@ function Navbar() {
     <nav
       className="navbar"
       style={{
-        height: isMobileOpen && isMobile ? "500px" : "80px",
+        height: isMobileOpen && isMobile ? "560px" : "80px",
         flexDirection: isMobileOpen && isMobile ? "column" : "row",
         padding: isMobile ? "10px 5%" : "0 5%",
         overflow : isMobileOpen ? "hidden" : "visible"
@@ -142,6 +144,28 @@ function Navbar() {
 
           <li>
             <a
+              href="#services"
+              className={activeSection === "services" ? "active" : ""}
+              onClick={navAnimation}
+            >
+              <LayoutDashboard />
+              Services
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#services"
+              className={activeSection === "services" ? "active" : ""}
+              onClick={() => isMobile && setIsMobileOpen(false)}
+            >
+              <LayoutDashboard />
+              Services
+            </a>
+          </li>
+
+          <li>
+            <a
               href="#mySkills"
               className={activeSection === "mySkills" ? "active" : ""}
               onClick={navAnimation}
@@ -170,7 +194,7 @@ function Navbar() {
               onClick={navAnimation}
             >
               <BriefcaseBusiness />
-              Experience
+              Process
             </a>
           </li>
 
@@ -235,7 +259,7 @@ function Navbar() {
               onClick={() => isMobile && setIsMobileOpen(false)}
             >
               <BriefcaseBusiness />
-              Experience
+              Process
             </a>
           </li>
 

@@ -117,6 +117,7 @@
 }
 
 .form-field input,
+.form-field select,
 .form-field textarea {
     width: 100%;
     border: 1px solid var(--border);
@@ -130,6 +131,7 @@
 }
 
 .form-field input:focus,
+.form-field select:focus,
 .form-field textarea:focus {
     border-color: var(--highlight-hover);
     box-shadow: 0 0 0 3px var(--accent);

@@ -11,6 +11,25 @@ function ContactMe() {
   const [ctaRef, ctaVisible] = useReveal();
   const [linksRef, linksVisible] = useReveal({ threshold: 0.1 });
 
+  const handleSubmit = (event) => {
+    event.preventDefault();
+    const data = new FormData(event.currentTarget);
+    const subject = encodeURIComponent(
+      `New project enquiry — ${data.get("projectType") || "Web project"}`
+    );
+    const body = encodeURIComponent(
+      [
+        `Name: ${data.get("name") || ""}`,
+        `Business / school: ${data.get("business") || ""}`,
+        `Email: ${data.get("email") || ""}`,
+        `Project type: ${data.get("projectType") || ""}`,
+        "",
+        data.get("message") || "",
+      ].join("\n")
+    );
+    window.location.href = `mailto:humayoonkhan003@gmail.com?subject=${subject}&body=${body}`;
+  };
+
   return (
     <section className="contact" id="contactMe">
       {/* ================= SECTION HEADING ================= */}
@@ -25,8 +44,8 @@ function ContactMe() {
         <h2>LET'S BUILD SOMETHING GREAT.</h2>
 
         <p>
-          Have an idea, web project, or development opportunity in mind? Let's
-          turn it into a modern, responsive, and useful digital experience.
+          Tell me what is stuck in spreadsheets or manual admin work, and
+          I will reply with honest next steps for your project.
         </p>
       </div>
 
@@ -44,8 +63,9 @@ function ContactMe() {
           <h3>Let's create something worth building.</h3>
 
           <p>
-            I'm available for web development projects, React.js applications,
-            and modern digital experiences.
+            I build management systems, booking websites, and custom MERN
+            web apps for schools, academies, and small businesses. Based in
+            Pakistan (PKT).
           </p>
 
           {/* Quick Message Button */}
@@ -76,85 +96,42 @@ function ContactMe() {
             <div className="form-heading">
               <span className="section-tag">QUICK MESSAGE</span>
 
-              <h3>Tell me about your idea.</h3>
+              <h3>Tell me about your project.</h3>
 
               <p>
-                Share a few details about your project and I'll get back to you.
+                Share a few details and this opens a pre-filled email to me —
+                no account or backend needed.
               </p>
             </div>
 
-            <form
-              action="https://formsubmit.co/humayoonkhan003@gmail.com"
-              method="POST"
-            >
-              {/* FormSubmit Settings */}
-              <input
-                type="hidden"
-                name="_subject"
-                value="New Portfolio Project Inquiry"
-              />
-
-              <input type="hidden" name="_template" value="table" />
-
-              <input type="hidden" name="_captcha" value="false" />
-
-              {/* ================= NAME ================= */}
+            <form onSubmit={handleSubmit}>
               <div className="form-field">
                 <label htmlFor="name">NAME</label>
-
-                <input
-                  type="text"
-                  id="name"
-                  name="name"
-                  placeholder="Your name"
-                  autoComplete="name"
-                  required
-                />
+                <input type="text" id="name" name="name" placeholder="Your name" autoComplete="name" required />
               </div>
-
-              {/* ================= EMAIL ================= */}
+              <div className="form-field">
+                <label htmlFor="business">BUSINESS / SCHOOL</label>
+                <input type="text" id="business" name="business" placeholder="Your school, academy, or business" autoComplete="organization" />
+              </div>
               <div className="form-field">
                 <label htmlFor="email">EMAIL</label>
-
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  placeholder="you@example.com"
-                  autoComplete="email"
-                  required
-                />
+                <input type="email" id="email" name="email" placeholder="you@example.com" autoComplete="email" required />
               </div>
-
-              {/* ================= SUBJECT ================= */}
               <div className="form-field">
-                <label htmlFor="subject">SUBJECT</label>
-
-                <input
-                  type="text"
-                  id="subject"
-                  name="subject"
-                  placeholder="What would you like to build?"
-                  autoComplete="off"
-                />
+                <label htmlFor="projectType">PROJECT TYPE</label>
+                <select id="projectType" name="projectType" defaultValue="Management System / Admin Dashboard">
+                  <option>Management System / Admin Dashboard</option>
+                  <option>Business Website + Booking / Enquiry Flow</option>
+                  <option>Custom MERN Web App / MVP</option>
+                  <option>Something else</option>
+                </select>
               </div>
-
-              {/* ================= MESSAGE ================= */}
               <div className="form-field">
                 <label htmlFor="message">MESSAGE</label>
-
-                <textarea
-                  id="message"
-                  name="message"
-                  rows="6"
-                  placeholder="Tell me a little about your project..."
-                  required
-                />
+                <textarea id="message" name="message" rows="6" placeholder="What do you need built? e.g. student records, attendance, and fees in one dashboard..." required />
               </div>
-
-              {/* ================= SUBMIT ================= */}
               <button type="submit" className="send-message-button">
-                SEND MESSAGE
+                SEND VIA EMAIL
                 <ArrowUpRight aria-hidden="true" />
               </button>
             </form>

@@ -33,34 +33,32 @@ function Hero() {
           id="welcome"
           className={`welcome reveal ${welcomeVisible ? "is-visible" : ""}`}
         >
-          WELCOME TO MY PORTFOLIO.
+          MUHAMMAD HUMAYOON — MERN STACK DEVELOPER
         </span>
 
         <h1
           ref={titleRef}
           className={`reveal ${titleVisible ? "is-visible" : ""}`}
         >
-          Hi, I'm{" "}
-          <span className="important">Muhammad Humayoon.</span>
-          <br />
-          I'm a{" "}
-          <span className="important">MERN Stack Developer.</span>
+          I build web apps that replace{" "}
+          <span className="important">spreadsheets</span> and{" "}
+          <span className="important">manual admin work.</span>
         </h1>
 
         <p
           ref={descRef}
           className={`intro-description reveal ${descVisible ? "is-visible" : ""}`}
         >
-          I build modern, responsive, and user-friendly web applications
-          using React.js, JavaScript, Node.js, Express.js, and MongoDB,
-          with a focus on clean interfaces, maintainable code, and exceptional
-          user experiences.
+          I'm Muhammad Humayoon, a MERN stack developer from Pakistan. I
+          help schools, academies, and small businesses manage students,
+          fees, bookings, and enquiries with fast, responsive React +
+          Node.js applications.
         </p>
 
         <div className="hero-tech-badges">
-          <span className="section-tag"><Code2 size={14} /> React &amp; Modern UI</span>
-          <span className="section-tag"><Cpu size={14} /> MERN Stack</span>
-          <span className="section-tag"><Layers size={14} /> Fully Responsive</span>
+          <span className="section-tag"><Code2 size={14} /> School &amp; Academy Systems</span>
+          <span className="section-tag"><Cpu size={14} /> React + Node.js + MongoDB</span>
+          <span className="section-tag"><Layers size={14} /> Admin Dashboards &amp; Booking Flows</span>
         </div>
 
         <div
@@ -68,20 +66,20 @@ function Hero() {
           className={`hero-btns reveal ${btnsVisible ? "is-visible" : ""}`}
         >
           <a href="#contactMe" className="hero-btn btn-primary">
-            Hire Me <ArrowUpRight />
+            Book a free project discussion <ArrowUpRight />
           </a>
 
           <a href="#myProjects" className="hero-btn btn-secondary">
-            View My Work
+            View my work
           </a>
         </div>
 
         <a
           ref={scrollRef}
-          href="#aboutMe"
+          href="#services"
           className={`btn-secondary scroll-about reveal ${scrollVisible ? "is-visible" : ""}`}
         >
-          Scroll to Explore <ArrowDown />
+          Explore Services <ArrowDown />
         </a>
       </div>
     </section>

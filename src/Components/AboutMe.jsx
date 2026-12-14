@@ -48,11 +48,11 @@ return ( <section className="about-me" id="aboutMe">
       </span>
 
       <div className="currently-building section-tag">
-        <small>CURRENTLY BUILDING</small>
+        <small>NOW BOOKING</small>
       </div>
 
       <div>
-        <p>Modern & interactive web experiences</p>
+        <p>Management systems &amp; booking web apps</p>
       </div>
 
     </div>
@@ -70,26 +70,24 @@ return ( <section className="about-me" id="aboutMe">
       </span>
 
       <h2>
-        Turning ideas into{" "}
+        Practical web apps your team can{" "}
         <span className="important">
-          modern web experiences.
+          actually use every day.
         </span>
       </h2>
 
       <p>
-        I'm Muhammad Humayoon, a MERN Stack Developer focused on
-        building modern, responsive, and user-friendly web
-        applications. I work with React.js, JavaScript, Node.js,
-        Express.js, and MongoDB to create interactive digital
-        experiences.
+        I build practical web applications, not just landing pages.
+        My recent work includes a school management system for
+        students, attendance, exams, and fees, an MDCAT preparation portal
+        with timed practice drills, and a hotel booking experience.
       </p>
 
       <p>
-        I care about clean interfaces, maintainable code, responsive
-        design, and thoughtful interactions that make web products
-        feel simple, fast, and enjoyable to use. I'm continuously
-        learning modern web technologies and improving my development
-        skills through practical projects.
+        I work with React, TypeScript, Node.js, Express, MongoDB, and
+        Supabase (PostgreSQL), and I care
+        about clean interfaces, maintainable code, and software that
+        non-technical staff can actually use every day.
       </p>
 
       {/* Information Cards */}
@@ -102,18 +100,18 @@ return ( <section className="about-me" id="aboutMe">
 
         <div className="about-detail">
           <span>BASED IN</span>
-          <strong className="important">Pakistan</strong>
+          <strong className="important">Pakistan (PKT)</strong>
         </div>
 
         <div className="about-detail">
           <span>FOCUS</span>
-          <strong className="important">MERN Stack Development</strong>
+          <strong className="important">Schools, Academies &amp; Small Businesses</strong>
         </div>
 
         <div className="about-detail">
-          <span>CURRENTLY LEARNING</span>
+          <span>AVAILABILITY</span>
           <strong className="important">
-            Modern Web Technologies
+            Open to New Projects
           </strong>
         </div>
 

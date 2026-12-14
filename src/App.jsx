@@ -9,6 +9,7 @@ import MyExperience from "./Components/MyExperience";
 import MyProjects from "./Components/MyProjects";
 import MySkills from "./Components/MySkills";
 import Navbar from "./Components/Navbar";
+import Services from "./Components/Services";
 import WhatIBring from "./Components/WhatIBring";
 
 function App() {
@@ -29,9 +30,11 @@ function App() {
 
         <AboutMe />
 
-        <MySkills />
+        <Services />
 
         <MyProjects />
+
+        <MySkills />
 
         <MyExperience />
 

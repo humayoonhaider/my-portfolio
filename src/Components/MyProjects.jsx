@@ -82,6 +82,19 @@ function ProjectCard({ project, index }) {
 
         <p>{project.description}</p>
 
+        {project.problem && project.built && (
+          <div className="project-framing">
+            <p>
+              <strong>Problem:</strong> {project.problem}
+            </p>
+            <p>
+              <strong>What I built:</strong> {project.built}
+            </p>
+          </div>
+        )}
+
+        {project.note && <p className="project-note">{project.note}</p>}
+
         <div className="project-actions">
           <a
             href={project.liveUrl}
@@ -128,8 +141,9 @@ function MyProjects() {
         <h2>PROJECTS</h2>
 
         <p>
-          A curated showcase of modern 3D, AI, hospitality, and full-stack web
-          applications crafted with React.js, Three.js, and responsive design.
+          Management systems, education portals, and booking experiences —
+          plus selected 3D and AI experiments that show the range behind
+          the client work.
         </p>
       </div>
 
@@ -145,12 +159,11 @@ function MyProjects() {
         ref={footerRef}
         className={`projects-footer reveal ${footerVisible ? "is-visible" : ""}`}
       >
-        <span className="section-tag">BUILD. LEARN. IMPROVE.</span>
+        <span className="section-tag">BUILD. SHIP. SUPPORT.</span>
 
         <p>
-          Every project is an opportunity to turn an idea into something useful,
-          while pushing the boundaries of 3D interfaces, React.js, APIs, and
-          responsive UI engineering.
+          Have a similar problem — students, fees, bookings, or enquiries
+          stuck in spreadsheets? That is exactly the kind of system I build.
         </p>
       </div>
     </section>

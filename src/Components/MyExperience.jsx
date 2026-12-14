@@ -20,15 +20,15 @@ function MyExperience() {
         }`}
       >
         <span className="section-tag">
-          MY JOURNEY
+          WHAT I DO
         </span>
 
-        <h2>EXPERIENCE &amp; GROWTH</h2>
+        <h2>WHAT I BUILD &amp; HOW I WORK</h2>
 
         <p>
-          My journey as a MERN Stack Developer — learning fundamentals,
-          building practical projects, solving problems, and continuously
-          improving my development skills.
+          Management systems and booking web apps for schools, academies,
+          and small businesses — built with React, Node.js, Express, and
+          MongoDB.
         </p>
       </div>
 
@@ -55,15 +55,15 @@ function MyExperience() {
 
           <div className="journey-content">
             <span className="journey-label section-tag">
-              FOUNDATION
+              WHAT I BUILD
             </span>
 
-            <h3>LEARNING</h3>
+            <h3>MANAGEMENT SYSTEMS</h3>
 
             <p>
-              Built my foundation in web development by learning HTML,
-              CSS, and JavaScript, while understanding how modern websites
-              are structured, styled, and made interactive.
+              Dashboards for students, attendance, fees, and exams —
+              replacing registers and spreadsheets with one
+              searchable system your staff can use daily.
             </p>
           </div>
         </article>
@@ -88,15 +88,15 @@ function MyExperience() {
 
           <div className="journey-content">
             <span className="journey-label section-tag">
-              DEVELOPMENT
+              WHO IT'S FOR
             </span>
 
-            <h3>BUILDING</h3>
+            <h3>SCHOOLS &amp; SMALL BUSINESSES</h3>
 
             <p>
-              Started turning my knowledge into practical web projects,
-              focusing on responsive interfaces, reusable React components,
-              clean layouts, and interactive functionality.
+              Schools, academies, training institutes, hotels, clinics,
+              and local services that need bookings, enquiries, and admin
+              work handled in one place.
             </p>
           </div>
         </article>
@@ -121,15 +121,15 @@ function MyExperience() {
 
           <div className="journey-content">
             <span className="journey-label section-tag">
-              PRACTICAL PROJECTS
+              HOW I WORK
             </span>
 
-            <h3>EXPLORING</h3>
+            <h3>DISCOVERY TO LAUNCH</h3>
 
             <p>
-              Expanded my development skills through practical projects
-              using React.js, JavaScript, APIs, Axios, Node.js, Express.js,
-              and other modern web development technologies.
+              We start with your workflow, agree the scope, then I design,
+              build, and launch — with progress you can check along the
+              way, not a surprise at the end.
             </p>
           </div>
         </article>
@@ -154,15 +154,15 @@ function MyExperience() {
 
           <div className="journey-content">
             <span className="journey-label section-tag">
-              CURRENT PHASE
+              AFTER LAUNCH
             </span>
 
-            <h3>GROWING</h3>
+            <h3>SUPPORT &amp; IMPROVEMENTS</h3>
 
             <p>
-              Continuing to grow as a MERN Stack Developer by exploring
-              modern technologies, improving code quality, strengthening
-              problem-solving skills, and building better user experiences.
+              After launch I help with fixes, small improvements, and new
+              features as your business grows, so the system keeps fitting
+              how you actually work.
             </p>
           </div>
         </article>
@@ -180,22 +180,31 @@ function MyExperience() {
 
         <div className="section-heading">
           <span className="section-tag">
-            DEVELOPER EVOLUTION
+            MY PROCESS
           </span>
 
-          <h2>WHOLE CYCLE</h2>
+          <h2>FROM IDEA TO LAUNCH</h2>
         </div>
 
 
         <div className="evolution-flow">
 
-          {/* Learn */}
+          {/* Discover */}
           <span>
-            LEARN
-
+            DISCOVER
             <p className="evolution-description">
-              I learn the fundamentals and understand how technologies
-              work before applying them.
+              I learn how your school or business actually works before writing code.
+            </p>
+          </span>
+
+          <span>→</span>
+
+
+          {/* Design */}
+          <span>
+            DESIGN
+            <p className="evolution-description">
+              We agree the screens, data, and scope so there are no surprises later.
             </p>
           </span>
 
@@ -205,62 +214,41 @@ function MyExperience() {
           {/* Build */}
           <span>
             BUILD
-
             <p className="evolution-description">
-              I turn what I learn into practical projects, reusable
-              components, and real web interfaces.
+              I build the app in stages you can review as it takes shape.
             </p>
           </span>
 
           <span>→</span>
 
 
-          {/* Break */}
+          {/* Test */}
           <span>
-            BREAK
-
+            TEST
             <p className="evolution-description">
-              Problems are part of development, and mistakes help me
-              understand what needs to improve.
+              I check the important flows — logins, forms, fees, bookings — before launch.
             </p>
           </span>
 
           <span>→</span>
 
 
-          {/* Debug */}
+          {/* Launch */}
           <span>
-            DEBUG
-
+            LAUNCH
             <p className="evolution-description">
-              I investigate problems, understand their causes, and
-              work toward reliable solutions.
+              We deploy it and make sure your team can use it from day one.
             </p>
           </span>
 
           <span>→</span>
 
 
-          {/* Improve */}
+          {/* Support */}
           <span>
-            IMPROVE
-
+            SUPPORT
             <p className="evolution-description">
-              I refine my code, interface, performance, and overall
-              user experience.
-            </p>
-          </span>
-
-          <span>→</span>
-
-
-          {/* Ship */}
-          <span>
-            SHIP
-
-            <p className="evolution-description">
-              I turn completed work into usable digital experiences
-              that solve practical problems.
+              Fixes and improvements after launch, as your needs grow.
             </p>
           </span>
 

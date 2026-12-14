@@ -14,6 +14,8 @@ import {
   Route,
   Server,
   ServerCog,
+  Box,
+  Cloud,
   Webhook,
   Wrench,
 } from "lucide-react";
@@ -54,12 +56,36 @@ const SKILL_CATEGORIES = [
         Icon: Braces,
       },
       {
+        id: "threejs",
+        name: "Three.js / WebGL",
+        subtitle: "Interactive 3D Interfaces",
+        description:
+          "I use Three.js and WebGL for interactive 3D showcases and product presentations, as in the NOVA robotics project.",
+        Icon: Box,
+      },
+      {
         id: "react",
         name: "React.js",
         subtitle: "Component-Based Interfaces",
         description:
           "I use React.js to build reusable, scalable, and interactive user interfaces using component-based architecture.",
         Icon: Atom,
+      },
+      {
+        id: "typescript",
+        name: "TypeScript",
+        subtitle: "Type-Safe JavaScript",
+        description:
+          "I use TypeScript for larger applications like the School MIS, so data shapes stay consistent and bugs surface before they reach users.",
+        Icon: Braces,
+      },
+      {
+        id: "tailwind",
+        name: "Tailwind CSS",
+        subtitle: "Utility-First Styling",
+        description:
+          "I use Tailwind CSS to build clean, consistent, responsive interfaces quickly, as in the School MIS dashboard.",
+        Icon: Palette,
       },
     ],
   },
@@ -92,6 +118,14 @@ const SKILL_CATEGORIES = [
         subtitle: "NoSQL Database",
         description:
           "I use MongoDB to design flexible schemas, store application data reliably, and power full-stack MERN applications.",
+        Icon: Database,
+      },
+      {
+        id: "supabase",
+        name: "Supabase / PostgreSQL",
+        subtitle: "Database, Auth & Security",
+        description:
+          "I use Supabase (PostgreSQL) with Auth and Row Level Security for systems like the School MIS, where each role should only see its own data.",
         Icon: Database,
       },
       {
@@ -134,6 +168,14 @@ const SKILL_CATEGORIES = [
         description:
           "I use Axios to communicate with REST APIs and handle HTTP requests between frontend applications and backend services.",
         Icon: ArrowLeftRight,
+      },
+      {
+        id: "cloudflare-workers",
+        name: "Cloudflare Workers",
+        subtitle: "Edge Deployment",
+        description:
+          "I use Cloudflare Workers to deploy fast, lightweight web apps and APIs at the edge, as in the MDCAT and ZENVEX projects.",
+        Icon: Cloud,
       },
       {
         id: "vscode",
@@ -246,11 +288,11 @@ function MySkills() {
         ref={statementRef}
         className={`skills-statement reveal ${statementVisible ? "is-visible" : ""}`}
       >
-        <span className="section-tag">DEVELOPER MINDSET</span>
+        <span className="section-tag">HOW I WORK</span>
 
         <p>
-          I don't just learn technologies — I learn how to use them to solve
-          problems and build better web experiences.
+          I pick the simplest stack that solves the problem reliably —
+          then build, ship, and support it.
         </p>
       </div>
     </section>
