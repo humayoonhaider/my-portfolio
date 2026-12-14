@@ -100,7 +100,7 @@ function Navbar() {
     <nav
       className="navbar"
       style={{
-        height: isMobileOpen && isMobile ? "560px" : "80px",
+        height: isMobileOpen && isMobile ? "620px" : "80px",
         flexDirection: isMobileOpen && isMobile ? "column" : "row",
         padding: isMobile ? "10px 5%" : "0 5%",
         overflow : isMobileOpen ? "hidden" : "visible"
@@ -147,17 +147,6 @@ function Navbar() {
               href="#services"
               className={activeSection === "services" ? "active" : ""}
               onClick={navAnimation}
-            >
-              <LayoutDashboard />
-              Services
-            </a>
-          </li>
-
-          <li>
-            <a
-              href="#services"
-              className={activeSection === "services" ? "active" : ""}
-              onClick={() => isMobile && setIsMobileOpen(false)}
             >
               <LayoutDashboard />
               Services
@@ -227,6 +216,17 @@ function Navbar() {
             >
               <UserRound />
               About
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#services"
+              className={activeSection === "services" ? "active" : ""}
+              onClick={() => isMobile && setIsMobileOpen(false)}
+            >
+              <LayoutDashboard />
+              Services
             </a>
           </li>
 
